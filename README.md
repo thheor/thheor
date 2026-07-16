@@ -1,6 +1,5 @@
 # 💫 About Me:
-Hi 👏, I'm Theo<br>A passionate AI/ML and Software developer
-
+Hi 👏, I'm Theo<br>A passionate Web/Software developer
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/lukman-prasetyo-341407326/) 
