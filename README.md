@@ -2,9 +2,9 @@
 I am a backend developer and cybersecurity enthusiast. I'm currently exploring the worlds of server side programming and cybersecurity through hands-on labs and CTF challenges. 
 
 <div align="center">
-  <a href="lukmanpr.netlify.app">Me</a> 
+  <a href="https://lukmanpr.netlify.app">Me</a> 
   <a href="https://linkedin.com/in/lukman-prasetyo-341407326/">LinkedIn</a>
-  <a href="instagram.com/lukmanp._">Instagram</a>
+  <a href="https://instagram.com/lukmanp._">Instagram</a>
 </div>
 
 # 💻 Tech Stack:
