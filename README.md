@@ -1,4 +1,4 @@
-# 👏 Hi I'm Theo!:
+# 👏 Hi I'm Theo!
 I am a backend developer and cybersecurity enthusiast. I'm currently exploring the worlds of server side programming and cybersecurity through hands-on labs and CTF challenges. 
 
 <div align="center">
