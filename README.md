@@ -1,13 +1,14 @@
-# 💫 About Me:
-Hi 👏, I'm Theo<br>A passionate Web/Software developer
+# 👏 Hi I'm Theo!:
+I am a backend developer and cybersecurity enthusiast. I'm currently exploring the worlds of server side programming and cybersecurity through hands-on labs and CTF challenges. 
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/lukman-prasetyo-341407326/) 
+<div align="center">
+  <a href="lukmanpr.netlify.app">Me</a> 
+  <a href="https://linkedin.com/in/lukman-prasetyo-341407326/">LinkedIn</a>
+  <a href="instagram.com/lukmanp._">Instagram</a>
+</div>
 
 # 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+[![My Skills](https://skillicons.dev/icons?i=js,ts,html,css,astro,react,express,bash,linux,neovim,postgres)](https://skillicons.dev)
+
 # 📊 GitHub Stats:
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=thheor&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=thheor&bg_color=0d1117&color=5bcdec&line=5bcdec&point=ffffff&area=true&hide_border=true&custom_title=My%20Activity&grid=false)](https://github.com/ashutosh00710/github-readme-activity-graph)
