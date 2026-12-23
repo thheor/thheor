@@ -11,4 +11,4 @@ I am a backend developer and cybersecurity enthusiast. I'm currently exploring t
 [![My Skills](https://skillicons.dev/icons?i=js,ts,html,css,astro,react,express,bash,linux,neovim,postgres)](https://skillicons.dev)
 
 # 📊 GitHub Stats:
-[![Theo's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=thheor&bg_color=0d1117&color=5bcdec&line=5bcdec&point=ffffff&area=true&hide_border=true&custom_title=My%20Activity&grid=false)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![thheor's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=thheor&theme=rogue&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
